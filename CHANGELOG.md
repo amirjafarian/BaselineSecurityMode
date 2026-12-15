@@ -20,6 +20,19 @@ Each release records the date its public Microsoft Learn sources were reviewed.
 
 ---
 
+## [Unreleased]
+
+Public documentation for the 2026 rollout preview reviewed 2026-12-15.
+
+### Added
+
+- A separate [2026 rollout preview](rollout-2026.md) with five starter checks, workload pilots,
+  and dependency-led changes. It adds 27 references and retains the original guide separately.
+- The explorer distinguishes the Exchange application access assessment from enforcement and
+  flags controls for which a supported reversal needs to be verified before deployment.
+
+---
+
 ## [1.0.4] - 2026-10-27
 
 Public documentation reviewed 2026-10-27 (no source changes).
